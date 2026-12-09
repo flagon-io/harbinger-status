@@ -1,31 +1,31 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Harbinger's status page, at status.useharbinger.com: GitHub Actions checks each site every five minutes and
+# GitHub Pages serves the page, so it stays up when Harbinger is down. Configuration:
+# https://upptime.js.org/docs/configuration
+owner: flagon-io
+repo: harbinger-status
 
+# Production, checked through Cloudflare, as people reach it. Each is the address that means "up": the site's page,
+# or the health endpoint the platform checks (the API's /readyz includes its database).
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Website
+    url: https://useharbinger.com
+  - name: App
+    url: https://app.useharbinger.com/livez
+  - name: API
+    url: https://api.useharbinger.com/readyz
+  - name: Docs
+    url: https://docs.useharbinger.com
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.useharbinger.com
+  logoUrl: https://raw.githubusercontent.com/flagon-io/harbinger-status/master/assets/logo.png
+  name: Harbinger
+  introTitle: "**Harbinger** status"
+  introMessage: Whether Harbinger is up, and what's being done when it isn't. Checked every five minutes.
   navbar:
     - title: Status
       href: /
+    - title: Harbinger
+      href: https://useharbinger.com
     - title: GitHub
       href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
